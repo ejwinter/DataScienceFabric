@@ -1,0 +1,10 @@
+studies/*/sensitive/
+studies/*/results/
+studies/*/.venv/
+studies/*/renv/
+studies/*/env/__pycache__/
+.focus
+staging/*
+!staging/README.md
+links/*
+!links/README.md

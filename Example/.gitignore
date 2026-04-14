@@ -1,0 +1,21 @@
+# DSFabric — shipped .gitignore
+
+# PHI inputs
+studies/*/sensitive/
+
+# Raw results
+studies/*/results/
+
+# Materialized environments (committed manifests, not the installs)
+studies/*/.venv/
+studies/*/renv/
+studies/*/env/__pycache__/
+
+# Local state
+.focus
+staging/*
+!staging/README.md
+
+# IDE-browsable source links (machine-local symlinks)
+links/*
+!links/README.md
